@@ -1,0 +1,251 @@
+:root {
+    --principal: #0f172a;
+    --secundario: #2563eb;
+    --fondo: #f1f5f9;
+    --blanco: #ffffff;
+    --texto: #1e293b;
+    --texto-secundario: #64748b;
+    --borde: #cbd5e1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-header {
+    background-color: var(--principal);
+    color: var(--blanco);
+    padding: 22px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.brand-tagline {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a {
+    color: var(--blanco);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.main-content {
+    min-height: 80vh;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    color: var(--blanco);
+    padding: 65px 0;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+    max-width: 850px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero-description {
+    max-width: 750px;
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-link {
+    display: inline-block;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 1px solid var(--blanco);
+}
+
+.catalog-section,
+.pricing-section,
+.simulator-info-section {
+    padding: 45px 0;
+}
+
+.pricing-section {
+    background-color: var(--blanco);
+}
+
+.section-header {
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    font-size: 30px;
+    color: var(--principal);
+    margin-bottom: 8px;
+}
+
+.section-header p {
+    color: var(--texto-secundario);
+}
+
+.steps-list {
+    background-color: var(--blanco);
+    padding: 25px 25px 25px 50px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+}
+
+.steps-list li {
+    margin-bottom: 15px;
+}
+
+.site-footer {
+    background-color: var(--principal);
+    color: var(--blanco);
+    padding: 30px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.site-footer p {
+    margin-bottom: 5px;
+}
+
+.footer-meta {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.product-title {
+    font-size: 22px;
+    color: var(--principal);
+    margin-bottom: 12px;
+}
+
+.product-summary {
+    font-size: 15px;
+    color: var(--texto-secundario);
+    margin-bottom: 15px;
+}
+
+.product-specs {
+    padding-left: 20px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.product-specs li {
+    margin-bottom: 10px;
+}
+
+.product-footer {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid var(--borde);
+}
+
+.price-label {
+    font-size: 13px;
+    color: var(--texto-secundario);
+}
+
+.product-price {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--secundario);
+    margin: 5px 0 0;
+}
+
+.product-price small {
+    font-size: 13px;
+    color: var(--texto-secundario);
+}
