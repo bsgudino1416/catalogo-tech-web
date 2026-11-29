@@ -161,7 +161,7 @@
     font-size: 11px;
     padding: 3px 8px;
   }
-
+ /* reduce el tamaño de la tabla*/
   table {
     font-size: 13px;
   }
@@ -170,4 +170,7 @@
   td {
     padding: 8px;
   }
+
 }
+
+/*==========================*/
