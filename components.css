@@ -113,3 +113,61 @@
     color: #64748b;
     background-color: #f1f5f9;
 }
+
+
+/*===COMPONENTE 3: Transiciones Suaves y Efectos :hover===*/
+
+/*transiciones*/
+.product-card,
+.nav-list a,
+.pricing-table tbody tr {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+/*efecto para el cursor*/
+.product-card:hover {
+  transform: translateY(-6px); 
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14); 
+}
+
+
+/*efecto curso enlaces*/
+.nav-list a:hover {
+  color: #2563eb;
+}
+
+/*efecto cursor tablas*/
+.pricing-table tbody tr:hover {
+  background-color: #eff6ff; 
+}
+
+/*===@media queries===*/
+
+/* Pantallas para Tablet (hasta 768px) */
+@media (max-width: 768px) {
+  table {
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    padding: 10px 12px;
+  }
+}
+
+/*Pantallas de Celulares (hasta 480px)*/
+@media (max-width: 480px) {
+  .badge {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+}
