@@ -8,6 +8,9 @@ Catálogo Tech Web es una plataforma educativa de comercio electrónico que pres
 | Integrante | Rol | Rama Asignada | Responsabilidades |
 
 | **Bryan Gudiño** | Integrante 1 | `feature/html-estructura` | Creación de la estructura semántica en `index.html`, maquetación del catálogo, tabla de tarifas y guía del usuario. |
+
 | **Josué Rojas** | Integrante 2 | `feature/css-layout` | Definición de paleta de colores, tipografía, estilos base en `styles.css`, distribución del layout con CSS Grid y Flexbox. |
+
 | **Anthony Vilaña** | Integrante 3 | `feature/css-responsive` | Creación de `components.css`, diseño de insignias (badges), estilo de tabla de descuentos, transiciones `:hover` y `@media queries` para tablet y móvil. |
+
 | **Abner Proaño** | Integrante 4 | `feature/js-logica` | Desarrollo de la lógica en `app.js`: bienvenida, validación de opciones con `while`, cálculo de reglas de negocio, ciclo de cotizaciones y resultados. |
