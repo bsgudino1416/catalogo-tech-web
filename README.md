@@ -1,10 +1,8 @@
 # Catálogo Tech Web
-
 Sitio web informativo y simulador interactivo de cotización para hardware y periféricos de tecnología. Este proyecto fue desarrollado de manera colaborativa utilizando Git y GitHub, aplicando buenas prácticas de control de versiones con ramas temáticas y flujo de Pull Requests.
 Catálogo Tech Web es una plataforma educativa de comercio electrónico que presenta un catálogo de productos con precios transparentes y una escala de descuentos por volumen. 
 
 ## Equipo de Desarrollo y Roles
-
 | Integrante | Rol | Rama Asignada | Responsabilidades |
 
 | **Bryan Gudiño** | Integrante 1 | `feature/html-estructura` | Creación de la estructura semántica en `index.html`, maquetación del catálogo, tabla de tarifas y guía del usuario. |
